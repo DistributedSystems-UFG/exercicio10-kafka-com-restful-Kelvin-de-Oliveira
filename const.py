@@ -1,0 +1,7 @@
+BROKER_ADDR = 'localhost'
+BROKER_PORT = '9092'
+
+GRPC_HOST = 'localhost'
+GRPC_PORT = '50051'
+
+REST_PORT = '5000'
